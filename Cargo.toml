@@ -1,0 +1,58 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/migrations-core",
+    "crates/adapters-fs",
+    "crates/adapters-s3",
+    "crates/adapters-azure",
+    "crates/compression",
+    "crates/crypto",
+    "crates/db",
+    "crates/cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+authors = ["Migrations Team"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/example/migrations"
+rust-version = "1.85"
+
+[workspace.dependencies]
+tokio = { version = "1.44", features = ["full"] }
+async-trait = "0.1"
+thiserror = "2.0"
+anyhow = "1.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+serde = { version = "1.0", features = ["derive"] }
+toml = "0.8"
+clap = { version = "4.5", features = ["derive"] }
+indicatif = "0.17"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1.16", features = ["v4", "serde"] }
+rusqlite = { version = "0.34", features = ["bundled", "chrono", "uuid"] }
+xxhash-rust = { version = "0.8", features = ["xxh3"] }
+blake3 = "1.8"
+zstd = "0.13"
+lz4_flex = "0.11"
+age = "0.11"
+aws-config = "1.6"
+aws-sdk-s3 = "1.82"
+azure_storage = "0.21"
+azure_identity = "0.21"
+google-cloud-storage = "0.50"
+futures = "0.3"
+bytes = "1.10"
+walkdir = "2.5"
+glob = "0.3"
+tempfile = "3.19"
+dirs = "6.0"
+serde_json = "1.0"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

@@ -1,0 +1,28 @@
+[package]
+name = "adapters-fs"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Local filesystem adapter for migrations"
+
+[dependencies]
+migrations-core = { path = "../migrations-core" }
+async-trait = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+walkdir = { workspace = true }
+glob = { workspace = true }
+chrono = { workspace = true }
+serde = { workspace = true }
+xxhash-rust = { workspace = true }
+futures = { workspace = true }
+bytes = { workspace = true }
+uuid = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }
+tokio-test = "0.4"

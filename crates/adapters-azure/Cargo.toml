@@ -1,0 +1,23 @@
+[package]
+name = "adapters-azure"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Azure Blob Storage and Archive adapter for migrations"
+
+[dependencies]
+migrations-core = { path = "../migrations-core" }
+async-trait = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+azure_storage = { workspace = true }
+azure_identity = { workspace = true }
+bytes = { workspace = true }
+futures = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

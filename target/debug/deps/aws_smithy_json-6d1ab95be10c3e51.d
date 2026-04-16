@@ -1,0 +1,10 @@
+F:\prjs\Projects\Projects\migrations\target\debug\deps\aws_smithy_json-6d1ab95be10c3e51.d: C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\lib.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\deserialize.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\deserialize\error.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\deserialize\token.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\escape.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\serialize.rs
+
+F:\prjs\Projects\Projects\migrations\target\debug\deps\libaws_smithy_json-6d1ab95be10c3e51.rmeta: C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\lib.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\deserialize.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\deserialize\error.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\deserialize\token.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\escape.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\serialize.rs
+
+C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\lib.rs:
+C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\deserialize.rs:
+C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\deserialize\error.rs:
+C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\deserialize\token.rs:
+C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\escape.rs:
+C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-smithy-json-0.62.5\src\serialize.rs:

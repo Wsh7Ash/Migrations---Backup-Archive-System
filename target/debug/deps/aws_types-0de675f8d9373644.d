@@ -1,0 +1,18 @@
+F:\prjs\Projects\Projects\migrations\target\debug\deps\aws_types-0de675f8d9373644.d: C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\lib.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\app_name.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\build_metadata.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\endpoint_config.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\origin.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\os_shim_internal.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\region.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\request_id.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\sdk_config.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\service_config.rs F:\prjs\Projects\Projects\migrations\target\debug\build\aws-types-9243cc75b4d64611\out/build_env.rs
+
+F:\prjs\Projects\Projects\migrations\target\debug\deps\libaws_types-0de675f8d9373644.rmeta: C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\lib.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\app_name.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\build_metadata.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\endpoint_config.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\origin.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\os_shim_internal.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\region.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\request_id.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\sdk_config.rs C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\service_config.rs F:\prjs\Projects\Projects\migrations\target\debug\build\aws-types-9243cc75b4d64611\out/build_env.rs
+
+C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\lib.rs:
+C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\app_name.rs:
+C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\build_metadata.rs:
+C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\endpoint_config.rs:
+C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\origin.rs:
+C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\os_shim_internal.rs:
+C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\region.rs:
+C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\request_id.rs:
+C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\sdk_config.rs:
+C:\Users\0\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\aws-types-1.3.14\src\service_config.rs:
+F:\prjs\Projects\Projects\migrations\target\debug\build\aws-types-9243cc75b4d64611\out/build_env.rs:
+
+# env-dep:CARGO_PKG_VERSION=1.3.14
+# env-dep:OUT_DIR=F:\\prjs\\Projects\\Projects\\migrations\\target\\debug\\build\\aws-types-9243cc75b4d64611\\out

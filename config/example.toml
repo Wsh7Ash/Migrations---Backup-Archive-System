@@ -1,0 +1,18 @@
+# Example migration configuration for local filesystem backup
+
+name = "backup-logs"
+
+[source]
+type = "filesystem"
+path = "/var/log"
+filter = "*.log"
+
+[destination]
+type = "filesystem"
+path = "/backup/archive/logs"
+
+[options]
+compress = "zstd"
+encrypt = false
+verify = true
+retention_days = 365
